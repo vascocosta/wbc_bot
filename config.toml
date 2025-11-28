@@ -1,0 +1,14 @@
+nickname = "wbc_bot"
+alt_nicks = ["wbc_bot_", "wbc_bot__"]
+username = "wbcbot"
+realname = "WBC Bot"
+server = "irc.quakenet.org"
+port = 6667
+use_tls = false
+encoding = "UTF-8"
+channels = ["#aviation"]
+user_info = "I'm a special bot"
+version = "0.1.0"
+
+[options]
+channel = "#aviation"
